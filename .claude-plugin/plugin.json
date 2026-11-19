@@ -1,0 +1,9 @@
+{
+  "name": "juice",
+  "version": "0.1.0",
+  "description": "Working on the Juice .NET framework, its services, the Juice Observability platform and juice-docs: the framework's rules, layouts, instrumentation and release flow.",
+  "author": { "name": "creatorflow-io" },
+  "homepage": "https://github.com/creatorflow-io/juice-claude",
+  "repository": "https://github.com/creatorflow-io/juice-claude",
+  "keywords": ["juice", "dotnet", "outbox", "mediatr", "observability"]
+}

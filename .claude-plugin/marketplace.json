@@ -1,0 +1,14 @@
+{
+  "name": "juice-claude",
+  "owner": { "name": "creatorflow-io" },
+  "metadata": {
+    "description": "Claude Code plugins for the Juice framework (creatorflow-io)."
+  },
+  "plugins": [
+    {
+      "name": "juice",
+      "source": "./",
+      "description": "Working on the Juice .NET framework, its services, the Juice Observability platform and juice-docs."
+    }
+  ]
+}
